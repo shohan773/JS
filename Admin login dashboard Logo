@@ -1,0 +1,6 @@
+function custom_login_logo() {
+  echo '<style type="text/css">
+    h1 a { background-image: url(https://saffederation.org/wp-content/uploads/2025/05/Logo.png) !important; background-size: 200px!important; width:200px !important; height:60px!important; }
+  </style>';
+}
+add_action('login_head', 'custom_login_logo');
